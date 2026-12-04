@@ -1,0 +1,39 @@
+name: Задача
+description: Новая возможность, улучшение, технический долг
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема
+      description: Что решаем и почему сейчас.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Решение
+      description: Что делаем и критерий готовности.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип
+      options:
+        - feature
+        - improvement
+        - tech-debt
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Контекст
+      description: Ссылки, макеты, связанные issue и PR.

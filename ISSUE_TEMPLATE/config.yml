@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Вопрос по организации
+    url: https://github.com/edesc-labs/.github/issues/new
+    about: Общие вопросы по организации, доступам и процессам.
