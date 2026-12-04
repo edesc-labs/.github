@@ -19,7 +19,7 @@
 ## Дорожная карта
 
 1. ✅ Шаблоны и профиль.
-2. ⬜ Rulesets: защита `main` (ревью, запрет force-push, required checks).
+2. ⚠️ Rulesets: `main-protection` (PR + 1 аппрув, запрет force-push и удаления ветки) действует на `.github`. Приватные репозитории — после апгрейда до GitHub Team; тогда заменить на один организационный ruleset.
 3. ⬜ Reusable workflows (`workflow_call`): lint/test по стекам, Docker/compose, сборка документации.
 4. ⬜ Self-hosted runners в контуре VPN.
 5. ⬜ IaC-репозиторий контура (Terraform/OpenTofu).
